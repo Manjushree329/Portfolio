@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+
+      rel="stylesheet" />
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/line-awesome/dist/line-awesome/css/line-awesome.min.css">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Portfolio | Manjushree</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__bar">
+        <a href="#"><span class="logo nav__logo">K</span> K Manjushree</a>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-3-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+            <li><a href="#service">Services</a></li>
+    
+        <li><a href="#certificates">Certificates</a></li>
+        
+        <li><a href="#portfolio">Projects</a></li>
+      
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn__large">Contact</a>
+    </nav>
+    <header class="section__container header__container" id="home">
+      <div class="header__image">
+        <img src="assets/myphoto.jpeg" alt="header" />
+      </div>
+      <div class="header__content">
+        <div>
+          <h1>Manjushree <br /></h1><h2>AI and ML engineer<br /></h2>
+        </div>
+        <p class="section__description">
+          As a future AI and ML Engineer, I aim to develop intelligent systems that solve real-world problems, optimize efficiency, and drive innovation using data-driven models, deep learning, and automation.
+        </p>
+        <div class="header__btn">    
+        <a href="https://www.linkedin.com/in/k-manjushree-45487b270" target="_blank" class="btn">
+        Hire Me Now
+    </a>
+    </div>         
+</body>
+</div>
+</div>
+      </header>
+
+    <section class="section__container about__container" id="about">
+      <div class="about__image">
+        
+        <img src="assets/Bgg.png" alt="about" class="about__img" />
+      </div>
+      <div class="about__content">
+        <h2 class="section__header">Bit About Me</h2>
+        <p class="section__description">
+         I am an aspiring AI and Machine Learning Engineer with a background in software engineering and project management. Passionate about AI, deep learning, and data science, I aim to build intelligent solutions for real-world challenges. With strong programming and analytical skills, I strive to innovate in automation, healthcare, and smart systems. My goal is to contribute to AI advancements that improve lives and drive technological progress.
+        </p>
+       <div class="about_btn"> 
+        <button class="btn" onclick="openResume()">
+        View Resume
+    </button>
+
+    <script>
+     
+    function openResume() {
+    // Create fullscreen container
+    const container = document.createElement('div');
+    container.style.position = 'fixed';
+    container.style.top = '0';
+    container.style.left = '0';
+    container.style.width = '100vw';
+    container.style.height = '100vh';
+    container.style.background = 'rgba(0, 0, 0, 0.9)';
+    container.style.zIndex = '9999';
+    container.style.display = 'flex';
+    container.style.alignItems = 'center';
+    container.style.justifyContent = 'center';
+    
+    // Create iframe for PDF
+    const iframe = document.createElement('iframe');
+    iframe.src = 'assets/Resume.pdf';
+    iframe.style.width = '90%';
+    iframe.style.height = '90%';
+    iframe.style.border = 'none';
+    iframe.style.borderRadius = '8px';
+    iframe.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.5)';
+    
+    // Create close button
+    const closeBtn = document.createElement('div');
+    closeBtn.innerHTML = '&times;';
+    closeBtn.style.position = 'absolute';
+    closeBtn.style.top = '20px';
+    closeBtn.style.right = '30px';
+    closeBtn.style.color = 'white';
+    closeBtn.style.fontSize = '40px';
+    closeBtn.style.cursor = 'pointer';
+    closeBtn.style.background = 'rgba(255, 255, 255, 0.2)';
+    closeBtn.style.width = '50px';
+    closeBtn.style.height = '50px';
+    closeBtn.style.borderRadius = '50%';
+    closeBtn.style.display = 'flex';
+    closeBtn.style.alignItems = 'center';
+    closeBtn.style.justifyContent = 'center';
+    closeBtn.style.transition = 'all 0.3s ease';
+    
+    // Close function
+    const closeResume = () => {
+        if (document.body.contains(container)) {
+            document.body.removeChild(container);
+        }
+        document.removeEventListener('keydown', handleEsc);
+    };
+    
+    // Handle ESC key
+    const handleEsc = (e) => {
+        if (e.key === 'Escape') {
+            closeResume();
+        }
+    };
+    
+    // Add click event to close button
+    closeBtn.onclick = closeResume;
+    
+    // Add hover effect to close button
+    closeBtn.onmouseover = () => {
+        closeBtn.style.background = 'rgba(255, 255, 255, 0.3)';
+        closeBtn.style.transform = 'scale(1.1)';
+    };
+    closeBtn.onmouseout = () => {
+        closeBtn.style.background = 'rgba(255, 255, 255, 0.2)';
+        closeBtn.style.transform = 'scale(1)';
+    };
+    
+    // Add elements to container
+    container.appendChild(closeBtn);
+    container.appendChild(iframe);
+    
+    // Add to body
+    document.body.appendChild(container);
+    
+    // Add ESC key listener
+    document.addEventListener('keydown', handleEsc);
+}
+    </script>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container service__container" id="service">
+      <h2 class="section__header">My specialized ablities</h2>
+      <div class="service__grid">
+        <div class="service__card">
+          <span><i class="ri-brain-line"></i></span>
+          <h4>AI and Ml </h4>
+          <p>
+            As an AI and ML future engineer, I provide AI and ML services, including machine learning model development, data analysis, predictive analytics, deep learning solutions, AI automation, natural language processing (NLP), and computer vision applications.
+          </p>
+        </div>
+        <div class="service__card">
+          <span>  <i class="ri-code-line"></i></span>
+
+          <h4>Python Programming</h4>
+          <p>
+            I can also help with Python Programming, including debugging, optimization, automation, data analysis, AI/ML implementation, web development, and scripting. I can also provide explanations, code reviews, and project guidance.
+          </p>
+        </div>
+        <div class="service__card">
+          <span><i class="ri-brain-fill"></i></span>
+          <h4>Generative AI</h4>
+          <p>
+            I can provide generative AI solutions, AI-driven content creation, prompt engineering, model fine-tuning, data analysis, automation, and innovative applications using advanced generative models to enhance creativity, efficiency, and decision-making.
+          </p>
+        </div>
+        <div class="service__card">
+          <span><i class="ri-window-fill"></i></span>
+          <h4>Full Stack Development</h4>
+          <p>
+          I can develop complete web applications, handling both front-end and back-end tasks using modern frameworks, databases, and responsive design.
+
+          </p>
+        </div>
+        <div class="service__card">
+          <span><i class="ri-bar-chart-line"></i></span>
+          <h4>Data analytics using excel</h4>
+          <p>
+            I can provide services like data cleaning, visualization, pivot tables, advanced formulas, automation with VBA, statistical analysis, dashboards, trend analysis, and Excel-based reporting for business insights.
+          </p>
+        </div>
+        <div class="service__card">
+          <span><i class="ri-code-box-fill"></i></span>
+          <h4>Java Programming</h4>
+          <p>
+            I can provide Java-based software development, backend solutions, object-oriented programming, optimization, automation, and scalable applications, ensuring efficiency, security, and performance in various domains.
+          </p>
+        </div>
+      </div>
+    </section>
+        <section class="section__container certificates__container" id="certificates">
+      <h2 class="section__header">My Certificates</h2>
+      <div class="certificates__grid">
+        <button class="certificate__btn" onclick="showCertificate(1)">Generative AI</button>
+        <button class="certificate__btn" onclick="showCertificate(2)">Artificial Intelligence</button>
+        <button class="certificate__btn" onclick="showCertificate(3)">Machine Learning</button>
+        <button class="certificate__btn" onclick="showCertificate(4)">Data Science and analytics</button>
+        <button class="certificate__btn" onclick="showCertificate(5)">Python Programming</button>
+        <button class="certificate__btn" onclick="showCertificate(6)">Java Programming</button>
+        <button class="certificate__btn" onclick="showCertificate(7)">Full Stack Development</button>
+        <button class="certificate__btn" onclick="showCertificate(8)">Data analytics</button>
+        <button class="certificate__btn" onclick="showCertificate(9)">TCS Ion Young Professional</button>
+        <button class="certificate__btn" onclick="showCertificate(10)">Cyber Job Simulation</button>
+      </div>
+    </section>
+    <script>
+      // Certificate viewer function
+      function showCertificate(certNumber) {
+        const container = document.createElement('div');
+        container.className = 'certificate-viewer';
+        
+        const img = document.createElement('img');
+        img.src = `assets/certificate-${certNumber}.png`;
+        img.alt = `Certificate ${certNumber}`;
+        
+        const closeBtn = document.createElement('button');
+        closeBtn.className = 'close-certificate';
+        closeBtn.innerHTML = '&times;';
+        closeBtn.onclick = () => document.body.removeChild(container);
+        
+        container.appendChild(closeBtn);
+        container.appendChild(img);
+        document.body.appendChild(container);
+      }
+    </script>
+    
+    <section class="section__container portfolio__container" id="portfolio">
+      <h2 class="section__header">My Projects</h2>
+      <p class="section__description">
+       
+      </p>
+      <div class="portfolio__grid">
+ <!-- Project 1 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/voice-controlled-ppt-maker.git" target="_blank">
+    <img src="assets/project-1.png" alt="">
+    <span class="hover-title">Voice Controlled PowerPoint Generator</span>
+  </a>
+</div>
+
+<!-- Project 2 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/ai-text-to-image-generator.git" target="_blank">
+    <img src="assets/project-2.png" alt="">
+    <span class="hover-title">AI Text-to-Image Converter</span>
+  </a>
+</div>
+
+<!-- Project 3 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/Student-feedback-analysis-.git" target="_blank">
+    <img src="assets/project-3.png" alt="">
+    <span class="hover-title">Student Feedback Analysis</span>
+  </a>
+</div>
+
+<!-- Project 4 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/Panovid-net.git" target="_blank">
+    <img src="assets/project-4.png" alt="">
+    <span class="hover-title">Panoramic Object Detection</span>
+  </a>
+</div>
+
+<!-- Project 5 -->
+<div class="portfolio__card">
+  <a href="https://manjushree329.github.io/Zomato--clone/" target="_blank">
+    <img src="assets/project-5.png" alt="">
+    <span class="hover-title">Zomato Clone</span>
+  </a>
+</div>
+
+<!-- Project 6 -->
+<div class="portfolio__card">
+  <a href="https://drive.google.com/file/d/13SKYl6xdkmJDTYvCYpK25dakEYo_XtbW/view?usp=drivesdk" target="_blank">
+    <img src="assets/project-6.png" alt="">
+    <span class="hover-title">Bus Management System</span>
+  </a>
+</div>
+
+<!-- Project 7 -->
+<div class="portfolio__card">
+  <a href="https://manjushree329.github.io/smart-study-planner/" target="_blank">
+    <img src="assets/project-7.png" alt="">
+    <span class="hover-title">Smart Study Planner</span>
+  </a>
+</div>
+
+<!-- Project 8 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/employee-time-analysis.git" target="_blank">
+    <img src="assets/project-8.png" alt="">
+    <span class="hover-title">Employee Time Analysis</span>
+  </a>
+</div>
+
+<!-- Project 9 -->
+<div class="portfolio__card">
+  <a href="https://github.com/Manjushree329/pie-chart-generator.git" target="_blank">
+    <img src="assets/project-9.png" alt="">
+    <span class="hover-title">Pie Chart Generator</span>
+  </a>
+</div>
+
+</div>
+
+      <div class="portfolio__banner">
+        <div class="portfolio__banner__card">
+          <span><i class="ri-macbook-line"></i></span>
+          <h4>Personal Projects</h4>
+          <p> created </p>
+        </div>
+        <div class="portfolio__banner__card">
+          <span><i class="ri-lightbulb-line"></i></span>
+          <h4>Related Skills</h4>
+          <p>gained</p>
+        </div>
+        <div class="portfolio__banner__card">
+          <span><i class="ri-heart-fill"></i></span>
+          <h4>Aiming for more</h4>
+          <p>projects</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container contact__container" id="contact">
+      <div class="logo">K</div>
+      <h2 class="section__header">Let's connect!</h2>
+      <p class="section__description">
+    I’m eager to learn, collaborate, and explore new opportunities in software engineering. If you’re looking for a passionate and dedicated fresher, feel free to reach out. Let’s connect and grow together!
+      </p>
+      <div class="contact__socials">
+        <a href="https://x.com/Manjushre72153K"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.linkedin.com/in/k-manjushree-45487b270"><i class="ri-linkedin-fill"></i></a>
+        <a href="https://github.com/Manjushree329"><i class="ri-github-fill"></i></a>
+      
+      </div>
+      
+    </section>
+<div style="text-align: center;">
+    <i class="ri-phone-fill"></i> <h3 style="display: inline;">7795444553</h3>  
+    <br>
+    <i class="ri-mail-fill"></i> <h3 style="display: inline;">kmanjushree4321@gmail.com</h3>
+    <br>
+      <i class="ri-map-pin-fill"></i> 
+<h3 style="display: inline; margin-left: 5px;">Bengaluru, Karnataka</h3>
+    <br>
+</div>
+    <footer class="footer">
+      Copyright © 2025 Manjushree portfolio. All rights reserved.
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
